@@ -1,0 +1,30 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langgraph
+
+# =====================================
+# Database Connectivity
+# =====================================
+sqlalchemy
+pymysql
+
+pandas
+numpy
+
+# =====================================
+# Data Validation
+# =====================================
+pydantic
+
+streamlit
+python-dotenv
+
+# Language Detection
+# =====================================
+langdetect
+
+jupyter
+ipykernel
+langsmith
